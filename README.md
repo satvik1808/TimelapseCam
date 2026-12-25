@@ -2,7 +2,7 @@
 
 A small macOS app that records your camera as a timelapse or a regular video, with a clean Liquid Glass interface.
 
-![Timelapse Cam main window](docs/screenshots/main-window.png)
+<img src="docs/icon.png" alt="Timelapse Cam icon" width="128">
 
 ## Features
 
@@ -20,6 +20,10 @@ A small macOS app that records your camera as a timelapse or a regular video, wi
 - macOS 14 (Sonoma) or later. The Liquid Glass look uses macOS 26; older systems fall back to material blur.
 - Swift 5.9+ toolchain (Xcode 15 or later) to build from source.
 
+## Download
+
+Get the `.dmg` from the [latest release](https://github.com/satvik1808/TimelapseCam/releases/latest), or see the [website](https://satvik1808.github.io/TimelapseCam/) first.
+
 ## Build and run
 
 ```bash
@@ -30,14 +34,6 @@ open TimelapseCam.app
 `build.sh` makes a release build, assembles `TimelapseCam.app` with the icon, and ad-hoc signs it. The signature is tied to the bundle ID, so macOS keeps the camera permission across rebuilds.
 
 Videos are saved to `~/Movies/Timelapses` by default and can be changed in Settings.
-
-## Screenshots
-
-Settings panel:
-
-![Settings](docs/screenshots/settings.png)
-
-To regenerate the screenshots, run `scripts/take-screenshots.sh`. It needs Screen Recording permission for your terminal.
 
 ## Project layout
 
